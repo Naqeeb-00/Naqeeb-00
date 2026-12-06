@@ -1,20 +1,16 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Naqeeb Ur Rehman — Software Engineer · Cybersecurity"/>
+  <img src="./assets/hero.svg" width="100%" alt="Naqeeb Ur Rehman, Software Engineer and Cybersecurity student"/>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/naqeeb-ur-rehman-27b357351"><img src="https://img.shields.io/badge/LinkedIn-050807?style=for-the-badge&logo=linkedin&logoColor=00FF41"/></a>
-  <a href="mailto:naqeebrehman0326@gmail.com"><img src="https://img.shields.io/badge/Email-050807?style=for-the-badge&logo=gmail&logoColor=00FF41"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Naqeeb-00&style=for-the-badge&color=050807&label=PROFILE+VIEWS&labelColor=0D1F14"/>
+  <a href="https://linkedin.com/in/naqeeb-ur-rehman-27b357351"><img src="https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge&logo=linkedin&logoColor=22D3EE&labelColor=121A33" alt="LinkedIn"/></a>
+  <a href="mailto:naqeebrehman0326@gmail.com"><img src="https://img.shields.io/badge/Email-0B1020?style=for-the-badge&logo=gmail&logoColor=F472B6&labelColor=121A33" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Naqeeb-00&style=for-the-badge&color=A78BFA&label=PROFILE+VIEWS&labelColor=121A33" alt="Profile views"/>
 </p>
 
-<img src="./divider.svg" width="100%"/>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 👤 About Me
-
-<p align="center">
-  <img src="./dossier.svg" width="100%" alt="Profile summary"/>
-</p>
+## 👋 About me
 
 I'm a **Software Engineering student specializing in Cybersecurity**. I work on both sides of security: understanding how attackers break systems, and building tools that detect and stop them.
 
@@ -23,53 +19,50 @@ I'm a **Software Engineering student specializing in Cybersecurity**. I work on 
 - 🧪 I practice in home labs and on platforms like **TryHackMe** and **PortSwigger Academy**
 - 🤝 **Open to internships, collaborations and security-focused projects**
 
-<img src="./divider.svg" width="100%"/>
-
-## 🎯 What I Do
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🔴 Offensive Security</h3>
-      Finding weaknesses before attackers do. Web app testing, network reconnaissance and vulnerability assessment based on the <b>OWASP Top 10</b>.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🟢 Defensive Security</h3>
-      Monitoring, detecting and responding. Writing detection rules, analyzing logs in a <b>SIEM</b> and mapping threats to <b>MITRE ATT&CK</b>.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🟣 Secure Development</h3>
-      Building software with security designed in from the start: secure APIs, automation scripts and tools that make analysts faster.
-    </td>
-  </tr>
-</table>
-
-<img src="./divider.svg" width="100%"/>
-
-## 🧰 Tech Stack
-
-The tools I use, grouped by the stage of security work they belong to, from scanning a target to responding to an incident.
-
 <p align="center">
-  <img src="./arsenal.svg" width="100%" alt="Tech stack organized by security workflow"/>
+  <img src="./assets/operations.svg" width="100%" alt="What I do: offensive security, defensive security and secure development"/>
 </p>
 
-<img src="./divider.svg" width="100%"/>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 📊 GitHub Activity
+## 🧰 Tech stack
+
+The languages and platforms I build with, and the security tools I use at each stage of the kill chain, from recon to incident response.
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Naqeeb-00&show_icons=true&count_private=true&hide_border=true&bg_color=050807&title_color=00FF41&icon_color=00FF41&text_color=A8FFB0&ring_color=00FF41"/>
-  <img height="165" src="https://streak-stats.demolab.com?user=Naqeeb-00&hide_border=true&background=050807&ring=00FF41&fire=FF2A6D&currStreakNum=00FF41&currStreakLabel=00FF41&sideNums=A8FFB0&sideLabels=4D7A5D&dates=2E6B45&stroke=123F27"/>
+  <img src="./assets/techstack.svg" width="100%" alt="Tech stack: Python, C++, Bash, FastAPI, PostgreSQL, Kali Linux, Linux, Docker, Git, VirtualBox, and security tools for recon, exploitation, detection and response"/>
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Naqeeb-00/Naqeeb-00/output/dashboard.svg" width="100%" alt="GitHub stats: commits, pull requests, issues, stars, streaks, languages and contribution activity"/>
 </p>
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Naqeeb-00/Naqeeb-00/output/snake.svg" alt="Contribution snake"/>
+  <img src="https://raw.githubusercontent.com/Naqeeb-00/Naqeeb-00/output/trophies.svg" width="100%" alt="GitHub trophies"/>
 </p>
 
-<img src="./divider.svg" width="100%"/>
+<sub>Generated twice a day by a GitHub Action in this repository, straight from the GitHub API, so the numbers are always exact.</sub>
 
-## 🤝 Let's Connect
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 🚀 Featured projects
+
+<p align="center">
+  <img src="./assets/project-wardex.svg" width="49%" alt="Wardex: agentic AI SOC analyst, final year project (private repository)"/>
+  <img src="./assets/project-services.svg" width="49%" alt="services-website: website for Nexrovo services (private repository)"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Naqeeb-00/Naqeeb-00/output/snake.svg" width="100%" alt="Contribution snake eating the contribution graph"/>
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 🤝 Let's connect
 
 I'm always happy to talk about security, CTFs, detection engineering or interesting projects. Reach out on **[LinkedIn](https://linkedin.com/in/naqeeb-ur-rehman-27b357351)** or by **[email](mailto:naqeebrehman0326@gmail.com)**.
 

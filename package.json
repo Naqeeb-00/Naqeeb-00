@@ -1,0 +1,12 @@
+{
+  "name": "naqeeb-00-profile",
+  "private": true,
+  "description": "Builds the animated SVGs for my GitHub profile README",
+  "scripts": {
+    "build:assets": "node scripts/build-assets.mjs",
+    "stats": "node scripts/generate-stats.mjs"
+  },
+  "devDependencies": {
+    "simple-icons": "^16.40.0"
+  }
+}

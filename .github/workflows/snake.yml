@@ -1,28 +1,97 @@
-name: Generate contribution snake
+name: Update profile (snake + stats)
+
+# Builds the contribution snake and the stats cards, then publishes them to
+# the "output" branch that README.md reads from.
+# Built so a hiccup never turns the run red: every step falls back to the
+# last published files, and the push is retried.
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
+    - cron: "17 */12 * * *" # twice a day, off the busy top of the hour
+  workflow_dispatch: # "Run workflow" button in the Actions tab
   push:
     branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/**"
 
 permissions:
   contents: write
 
+# Never let two runs push at the same time (that can cause a 403/409 on push).
+concurrency:
+  group: profile-output
+  cancel-in-progress: false
+
 jobs:
-  generate:
+  update:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: Platane/snk@v3
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Load last published files (used as fallback)
+        run: |
+          mkdir -p prev dist
+          if git fetch --depth=1 origin output; then
+            git archive FETCH_HEAD | tar -x -C prev
+          else
+            echo "No output branch yet, starting fresh."
+          fi
+          ls -la prev
+
+      - name: Generate contribution snake
+        id: snake
+        continue-on-error: true
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?palette=github-dark&color_snake=#00FF41&color_dots=#0D1F14,#0E4429,#006D32,#26A641,#39D353
+            dist/snake.svg?palette=github-dark&color_snake=#22D3EE&color_dots=#172042,#1E5A78,#22D3EE,#A78BFA,#F472B6
 
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
+      - name: Keep previous snake if generation failed
+        run: |
+          if [ ! -s dist/snake.svg ]; then
+            if [ -s prev/snake.svg ]; then
+              cp prev/snake.svg dist/snake.svg
+              echo "::warning title=Snake::Snake generation failed, kept the previous snake."
+            else
+              echo "::warning title=Snake::Snake generation failed and there is no previous snake yet."
+            fi
+          fi
+
+      - name: Generate stats cards
+        env:
+          # Uses your personal token if you added the STATS_TOKEN secret
+          # (counts private repos), otherwise the built-in token (public only).
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          HAS_PAT: ${{ secrets.STATS_TOKEN != '' }}
+          GH_USER: ${{ github.repository_owner }}
+          OUT_DIR: dist
+          PREV_DIR: prev
+        run: node scripts/generate-stats.mjs
+
+      - name: Publish to output branch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd dist
+          if [ -z "$(ls -A)" ]; then
+            echo "::warning title=Publish::Nothing to publish."
+            exit 0
+          fi
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Update profile snake and stats"
+          for i in 1 2 3; do
+            if git push -q --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output; then
+              echo "Published to the output branch."
+              exit 0
+            fi
+            echo "Push failed (attempt $i of 3), retrying in $((i * 20))s..."
+            sleep $((i * 20))
+          done
+          echo "::warning title=Publish::Could not push after 3 attempts. The README keeps showing the previous version."

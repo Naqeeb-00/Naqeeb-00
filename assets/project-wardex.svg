@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="140" viewBox="0 0 412 140" role="img" aria-label="Wardex: Agentic AI SOC analyst: SIEM + SOAR that triages alerts and automates response">
+<title>Wardex: Agentic AI SOC analyst: SIEM + SOAR that triages alerts and automates response</title>
+<defs>
+  <linearGradient id="g-grad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE"/>
+    <stop offset="0.5" stop-color="#A78BFA"/>
+    <stop offset="1" stop-color="#F472B6"/>
+  </linearGradient>
+  <filter id="g-glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="4" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs>
+<style>
+  .t{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#E6EAFF}
+  .m{font-family:'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace}
+  .mu{fill:#8B95C9}
+  .up{animation:up .7s ease-out backwards}
+  @keyframes up{from{transform:translateY(6px)}to{transform:none}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  
+    .glow{animation:g 4s ease-in-out infinite}
+    @keyframes g{50%{opacity:.25}}
+</style>
+  <rect x=".5" y=".5" width="411" height="139" rx="14" fill="#121A33" stroke="#243056"/>
+  <rect x="0" y="14" width="4" height="112" rx="2" fill="#22D3EE" filter="url(#g-glow)" class="glow"/>
+  <g class="up">
+    <text x="26" y="40" class="t" font-size="19" font-weight="700" fill="#22D3EE" style="fill:#22D3EE">Wardex</text>
+    <text x="26" y="70" class="t mu" font-size="13">Agentic AI SOC analyst: SIEM + SOAR</text><text x="26" y="90" class="t mu" font-size="13">that triages alerts and automates response</text>
+    <rect x="26" y="110" width="148" height="20" rx="10" fill="#22D3EE" fill-opacity=".14"/>
+    <text x="37" y="124" class="t" font-size="11" fill="#22D3EE" style="fill:#22D3EE">Final year project</text>
+    <g transform="translate(320,110)">
+      <rect width="72" height="20" rx="10" fill="#0B1020" stroke="#243056"/>
+      <path d="M11 9v-2a4 4 0 0 1 8 0v2M10 9h10v7h-10z" fill="none" stroke="#8B95C9" stroke-width="1.4" stroke-linejoin="round"/>
+      <text x="25" y="14" class="t mu" font-size="11">Private</text>
+    </g>
+  </g>
+</svg>
