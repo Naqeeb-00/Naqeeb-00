@@ -45,7 +45,7 @@ The languages and platforms I build with, and the security tools I use at each s
   <img src="https://raw.githubusercontent.com/Naqeeb-00/Naqeeb-00/output/trophies.svg" width="100%" alt="GitHub trophies"/>
 </p>
 
-<sub>Generated twice a day by a GitHub Action in this repository, straight from the GitHub API, so the numbers are always exact.</sub>
+
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
