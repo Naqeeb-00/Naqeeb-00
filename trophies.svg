@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="150" viewBox="0 0 840 150" role="img" aria-label="GitHub trophies for Naqeeb-00">
+<title>GitHub trophies for Naqeeb-00</title>
+<defs>
+  <linearGradient id="g-grad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE"/>
+    <stop offset="0.5" stop-color="#A78BFA"/>
+    <stop offset="1" stop-color="#F472B6"/>
+  </linearGradient>
+  <filter id="g-glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="4" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs>
+<style>
+  .t{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#E6EAFF}
+  .m{font-family:'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace}
+  .mu{fill:#8B95C9}
+  .up{animation:up .7s ease-out backwards}
+  @keyframes up{from{transform:translateY(6px)}to{transform:none}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  
+</style>
+  <g class="up" style="animation-delay:0s">
+      <rect x="11" y="12" width="128" height="126" rx="12" fill="#121A33" stroke="#CD7F32" stroke-opacity="0.55"/>
+      <g transform="translate(75,46)" >
+        <path d="M-14 -18h28v6c0 10-6 16-14 17-8-1-14-7-14-17zM-14 -15h-7c0 8 4 12 8 12M14 -15h7c0 8-4 12-8 12M-3 5h6v6h-6zM-9 11h18v4h-18z" fill="#CD7F32" stroke="#CD7F32" stroke-width="2" stroke-linejoin="round" fill-opacity="0.9"/>
+      </g>
+      <text x="75" y="84" text-anchor="middle" class="t" font-size="13" font-weight="600">Commits</text>
+      <text x="75" y="104" text-anchor="middle" class="t" font-size="12" fill="#CD7F32" style="fill:#CD7F32">Bronze · 13</text>
+      <text x="75" y="124" text-anchor="middle" class="t" font-size="10" fill="#5A6496" style="fill:#5A6496">next: 100</text>
+    </g><g class="up" style="animation-delay:0.1s">
+      <rect x="149" y="12" width="128" height="126" rx="12" fill="#121A33" stroke="#CD7F32" stroke-opacity="0.55"/>
+      <g transform="translate(213,46)" >
+        <path d="M-14 -18h28v6c0 10-6 16-14 17-8-1-14-7-14-17zM-14 -15h-7c0 8 4 12 8 12M14 -15h7c0 8-4 12-8 12M-3 5h6v6h-6zM-9 11h18v4h-18z" fill="#CD7F32" stroke="#CD7F32" stroke-width="2" stroke-linejoin="round" fill-opacity="0.9"/>
+      </g>
+      <text x="213" y="84" text-anchor="middle" class="t" font-size="13" font-weight="600">Pull requests</text>
+      <text x="213" y="104" text-anchor="middle" class="t" font-size="12" fill="#CD7F32" style="fill:#CD7F32">Bronze · 1</text>
+      <text x="213" y="124" text-anchor="middle" class="t" font-size="10" fill="#5A6496" style="fill:#5A6496">next: 10</text>
+    </g><g class="up" style="animation-delay:0.2s">
+      <rect x="287" y="12" width="128" height="126" rx="12" fill="#121A33" stroke="#CD7F32" stroke-opacity="0.55"/>
+      <g transform="translate(351,46)" >
+        <path d="M-14 -18h28v6c0 10-6 16-14 17-8-1-14-7-14-17zM-14 -15h-7c0 8 4 12 8 12M14 -15h7c0 8-4 12-8 12M-3 5h6v6h-6zM-9 11h18v4h-18z" fill="#CD7F32" stroke="#CD7F32" stroke-width="2" stroke-linejoin="round" fill-opacity="0.9"/>
+      </g>
+      <text x="351" y="84" text-anchor="middle" class="t" font-size="13" font-weight="600">Repositories</text>
+      <text x="351" y="104" text-anchor="middle" class="t" font-size="12" fill="#CD7F32" style="fill:#CD7F32">Bronze · 1</text>
+      <text x="351" y="124" text-anchor="middle" class="t" font-size="10" fill="#5A6496" style="fill:#5A6496">next: 5</text>
+    </g><g class="up" style="animation-delay:0.30000000000000004s">
+      <rect x="425" y="12" width="128" height="126" rx="12" fill="#121A33" stroke="#243056" stroke-opacity="1"/>
+      <g transform="translate(489,46)" >
+        <path d="M-14 -18h28v6c0 10-6 16-14 17-8-1-14-7-14-17zM-14 -15h-7c0 8 4 12 8 12M14 -15h7c0 8-4 12-8 12M-3 5h6v6h-6zM-9 11h18v4h-18z" fill="none" stroke="#5A6496" stroke-width="2" stroke-linejoin="round" fill-opacity="0"/>
+      </g>
+      <text x="489" y="84" text-anchor="middle" class="t" font-size="13" font-weight="600">Stars</text>
+      <text x="489" y="104" text-anchor="middle" class="t" font-size="12" fill="#5A6496" style="fill:#5A6496">Locked · 0</text>
+      <text x="489" y="124" text-anchor="middle" class="t" font-size="10" fill="#5A6496" style="fill:#5A6496">next: 1</text>
+    </g><g class="up" style="animation-delay:0.4s">
+      <rect x="563" y="12" width="128" height="126" rx="12" fill="#121A33" stroke="#22D3EE" stroke-opacity="0.55"/>
+      <g transform="translate(627,46)" filter="url(#g-glow)">
+        <path d="M-14 -18h28v6c0 10-6 16-14 17-8-1-14-7-14-17zM-14 -15h-7c0 8 4 12 8 12M14 -15h7c0 8-4 12-8 12M-3 5h6v6h-6zM-9 11h18v4h-18z" fill="#22D3EE" stroke="#22D3EE" stroke-width="2" stroke-linejoin="round" fill-opacity="0.9"/>
+      </g>
+      <text x="627" y="84" text-anchor="middle" class="t" font-size="13" font-weight="600">Longest streak</text>
+      <text x="627" y="104" text-anchor="middle" class="t" font-size="12" fill="#22D3EE" style="fill:#22D3EE">Platinum · 38</text>
+      <text x="627" y="124" text-anchor="middle" class="t" font-size="10" fill="#5A6496" style="fill:#5A6496">next: 60</text>
+    </g><g class="up" style="animation-delay:0.5s">
+      <rect x="701" y="12" width="128" height="126" rx="12" fill="#121A33" stroke="#C0C8D8" stroke-opacity="0.55"/>
+      <g transform="translate(765,46)" >
+        <path d="M-14 -18h28v6c0 10-6 16-14 17-8-1-14-7-14-17zM-14 -15h-7c0 8 4 12 8 12M14 -15h7c0 8-4 12-8 12M-3 5h6v6h-6zM-9 11h18v4h-18z" fill="#C0C8D8" stroke="#C0C8D8" stroke-width="2" stroke-linejoin="round" fill-opacity="0.9"/>
+      </g>
+      <text x="765" y="84" text-anchor="middle" class="t" font-size="13" font-weight="600">Contributions</text>
+      <text x="765" y="104" text-anchor="middle" class="t" font-size="12" fill="#C0C8D8" style="fill:#C0C8D8">Silver · 265</text>
+      <text x="765" y="124" text-anchor="middle" class="t" font-size="10" fill="#5A6496" style="fill:#5A6496">next: 500</text>
+    </g>
+</svg>
