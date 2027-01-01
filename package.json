@@ -7,6 +7,6 @@
     "stats": "node scripts/generate-stats.mjs"
   },
   "devDependencies": {
-    "simple-icons": "^16.40.0"
+    "simple-icons": "^16.42.0"
   }
 }
